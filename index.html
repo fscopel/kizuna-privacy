@@ -12,14 +12,18 @@
 
 <h2>What the app accesses on your device, and why</h2>
 <ul>
-<li><strong>Contacts</strong>: to list your contacts and show their dossier.</li>
-<li><strong>Call log</strong>: to show call history and call statistics (number of calls, talk time) for each contact.</li>
+<li><strong>Contacts</strong>: to list your contacts (with their photos), search them, show every detail in their dossier, find possible duplicates, and remind you of birthdays if you turn that on.</li>
+<li><strong>Call log</strong>: to show call history and call statistics (number of calls, talk time) for each contact. Kizuna changes the call log only when you delete calls or clear your history, and to mark missed calls as seen (asked the first time you delete a call).</li>
+<li><strong>Contacts (changing)</strong> (asked the first time you change a contact): to save what you do in Kizuna to your contacts, so it matches Google Contacts: favourites, new and edited contacts (including a photo you choose or take), deleting contacts, labels, linking or unlinking duplicates, a contact's ringtone and "route to voicemail", and contacts you import from a .vcf file. Kizuna writes to the account you pick (for example your Google account, which then syncs them as usual, or the phone only); it does not send contacts anywhere itself.</li>
+<li><strong>Files you choose</strong>: when you import contacts, Kizuna reads only the .vcf file you pick; when you export, it writes only to the file you create in Android's file picker. Sharing a contact (as a vCard, or as a QR code shown on screen) only happens when you ask, to the app or person you choose.</li>
+<li><strong>Voicemail</strong>: as your default phone app, to list and play visual voicemail that your carrier's voicemail app stored on the phone, mark it heard and delete it when you ask.</li>
+<li><strong>Call screening</strong>: as your default phone app, Kizuna checks each incoming call against your blocked numbers and your call-screening settings (block private numbers, silence numbers not in your contacts). This happens on the phone; numbers are not sent anywhere.</li>
 <li><strong>SMS and MMS messages</strong>: to show, send and receive text messages, and to compute message statistics. This requires Kizuna to be your default SMS app.</li>
 <li><strong>Phone calls</strong>: to place, answer and manage calls as your default phone app.</li>
-<li><strong>Notifications</strong>: to alert you to incoming calls and messages.</li>
+<li><strong>Notifications</strong>: to alert you to incoming calls and messages and, if you turn it on, to contacts' birthdays.</li>
 <li><strong>Microphone</strong> (asked the first time you record a voice message): to record a voice message, only while you hold or tap the record button. The recording is only put into a message you choose to send; Kizuna does not listen or record at any other time.</li>
 <li><strong>Location</strong> (asked the first time you send your location): to read your current position once, when you choose to send it, and put it as a map link into a message you send. Kizuna does not track or store your location.</li>
-<li><strong>Phone state and phone numbers</strong> (asked when you choose a SIM or fix group members): to list your SIM cards so you can choose which one sends, and to recognize your own number so it isn't shown as a group member.</li>
+<li><strong>Phone state and phone numbers</strong> (asked when you choose a SIM or fix group members): to list your SIM cards so you can choose which one sends a message or places a call, to show your voicemail number, and to recognize your own number so it isn't shown as a group member.</li>
 <li><strong>Blocked numbers</strong>: to block and unblock numbers through Android's shared block list, when you ask it to.</li>
 </ul>
 <p>This data is processed only on your device. Any statistics or summaries the app works out are stored only in the app's private storage on your device.</p>
@@ -32,7 +36,7 @@
 <p>Kizuna does not send your data to the developer or to any third party. Apart from the diagnostic data Google's ML Kit library may send (see above), nothing leaves your device except messages you send yourself (including any voice recording, location link or file you put in them), which go to the people you send them to through your mobile carrier. "Report spam" only blocks the number and deletes the conversation on your device; it is not reported to anyone. Sending an SMS or placing a call goes through your mobile carrier, as with any phone app.</p>
 
 <h2>Data retention and deletion</h2>
-<p>The app keeps only its settings (such as your chosen color theme), per-conversation settings (archived, pinned, muted, starred, group names, chosen SIM), unsent drafts and scheduled messages in its private storage. Uninstalling the app or clearing its storage deletes them. Your contacts, call log and messages belong to Android's system storage and are not removed by uninstalling Kizuna.</p>
+<p>The app keeps only its settings (such as your chosen color theme, speed dials, quick responses, the SIM to call with, the order of your favourites, the account new contacts are saved to, suggested duplicates you dismissed and whether birthday reminders are on), per-conversation settings (archived, pinned, muted, starred, group names, chosen SIM), unsent drafts and scheduled messages in its private storage. Uninstalling the app or clearing its storage deletes them. Your contacts, call log and messages belong to Android's system storage and are not removed by uninstalling Kizuna.</p>
 
 <h2>Children</h2>
 <p>Kizuna is not directed at children under 13.</p>
